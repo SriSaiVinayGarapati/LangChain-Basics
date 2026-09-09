@@ -4,12 +4,12 @@ _ = load_dotenv(find_dotenv())
 
 from langchain_groq import ChatGroq
 
-llamaChatModel = ChatGroq(
-    model="llama3-70b-8192"
+OpenAIGroqChatModel = ChatGroq(
+    model="openai/gpt-oss-20b" , max_tokens = 4096
 )
 
-mistralChatModel = ChatGroq(
-    model="mixtral-8x7b-32768"
+qwenChatModel = ChatGroq(
+    model="qwen/qwen3.8-27b"
 )
 
 messages = [
@@ -19,20 +19,20 @@ messages = [
 
 print("\n----------\n")
 
-print("How many members of the family died tragically? - LLama3 Response:")
+print("How many members of the family died tragically? - OpenAIGroq Response:")
 
 print("\n----------\n")
 
-llamaResponse = llamaChatModel.invoke(messages)
+OpenAIGroqResponse = OpenAIGroqChatModel.invoke(messages)
 
-print(llamaResponse.content)
-
-print("\n----------\n")
-
-print("How many members of the family died tragically? - Mistral Response:")
+print(OpenAIGroqResponse.content)
 
 print("\n----------\n")
 
-mistralResponse = mistralChatModel.invoke(messages)
+print("How many members of the family died tragically? - Qwen Response:")
 
-print(mistralResponse.content)
+print("\n----------\n")
+
+qwenResponse = qwenChatModel.invoke(messages)
+
+print(qwenResponse.content)

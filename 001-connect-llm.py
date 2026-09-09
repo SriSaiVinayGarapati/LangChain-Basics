@@ -40,7 +40,8 @@ print("\n----------\n")
 
 from langchain_openai import ChatOpenAI
 
-chatModel = ChatOpenAI(model="gpt-3.5-turbo-0125")
+chatModel = ChatOpenAI(model="gpt-4o-mini-2024-07-18")
+print(chatModel)
 
 messages = [
     ("system", "You are an historian expert in the Kennedy family."),
