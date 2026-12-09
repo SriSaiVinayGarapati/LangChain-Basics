@@ -1,3 +1,1 @@
-Langchain Basics - Practice
-
-Resources credit - Julio colomer
+Langchain Basics for practice
